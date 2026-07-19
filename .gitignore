@@ -1,0 +1,6 @@
+build/
+tools/.realkey
+src/vm_program.h
+__pycache__/
+*.o
+*.so
